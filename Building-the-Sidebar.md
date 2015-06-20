@@ -1,3 +1,5 @@
+## Quick start
+
 Building a new Sidebar is very easy. You create a new class that implements `Maatwebsite\Sidebar\Sidebar` interface. This will force you to have a `build` and `getMenu` method.
 
 `getMenu` should return the menu instance, which you can inject into the constructor as `Maatwebsite\Sidebar\Menu`.
@@ -44,3 +46,13 @@ class MySidebar implements Sidebar
     }
 }
 ```
+
+## Menu
+
+## Groups
+
+## Items
+
+## Badges
+
+## Appends
