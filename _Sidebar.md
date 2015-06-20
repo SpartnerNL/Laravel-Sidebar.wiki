@@ -6,6 +6,6 @@
     - Items
     - Badges
     - Appends
-* Caching the Sidebar
 * Registering the Sidebar
 * Rendering the Sidebar
+* Caching the Sidebar
