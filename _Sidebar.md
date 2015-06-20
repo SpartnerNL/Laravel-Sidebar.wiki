@@ -1,6 +1,6 @@
 * Building the Sidebar
-    * Quick start
-    * Groups
+    - Quick start
+    - Groups
     - Menu
     - Groups
     - Items
