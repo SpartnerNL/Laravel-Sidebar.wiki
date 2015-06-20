@@ -1,36 +1,46 @@
-Building a new Sidebar is very easy. You can easily call the builder inside a view creator (http://laravel.com/docs/5.0/views#view-composers) and define all the groups and items in there. 
+Building a new Sidebar is very easy. You create a new class that implements `Maatwebsite\Sidebar\Sidebar` interface. This will force you to have a `build` and `getMenu` method.
 
-The `Maatwebsite\Sidebar\Builder` class is an interface and a `DefaultBuilder` is bound. This allows the builder implementation to be swapped to an own implementation or to apply decorators like the `CacheDecorator` which is already implemented in this package.
+`getMenu` should return the menu instance, which you can inject into the constructor as `Maatwebsite\Sidebar\Menu`.
+
+Inside `build` you can add the groups and items. 
 
 ```php
 
-use Maatwebsite\Sidebar\Builder;
+use Maatwebsite\Sidebar\Menu;
+use Maatwebsite\Sidebar\Sidebar;
 
-class SidebarCreator
+class MySidebar implements Sidebar
 {
 
-/**
-     * @var Builder
+    /**
+     * @var Menu
      */
-    private $sidebar;
+    protected $menu;
 
     /**
-     * @param Builder $sidebar
+     * @param Menu $menu
      */
-    public function __construct(Builder $sidebar)
+    public function __construct(Menu $menu)
     {
-        $this->sidebar = $sidebar;
+        $this->menu = $menu;
     }
 
     /**
-     * @param $view
+     * Build your sidebar implementation here
      */
-    public function create($view)
+    public function build()
     {
-        $view->menu = $this->sidebar->build(function(\Maatwebsite\Sidebar\Menu $menu {
-
+        $this->menu->group('settings', function(Group $group) {
+            $group->item('User Settings');
         });
     }
 
+    /**
+     * @return Menu
+     */
+    public function getMenu()
+    {
+        return $this->menu;
+    }
 }
 ```
