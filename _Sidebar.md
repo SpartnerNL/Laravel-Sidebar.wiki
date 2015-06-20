@@ -1,7 +1,6 @@
 * [Installation](https://github.com/Maatwebsite/Laravel-Sidebar/wiki)
 * [Upgrade guide](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Upgrade-guide)
 * [Building the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Building-the-Sidebar)
-    - Groups
     - Menu
     - Groups
     - Items
