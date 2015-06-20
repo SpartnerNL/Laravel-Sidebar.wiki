@@ -1,4 +1,4 @@
-* Building the Sidebar
+* [Building the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Building-the-Sidebar)
     - Quick start
     - Groups
     - Menu
