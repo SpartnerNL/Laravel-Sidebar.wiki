@@ -1,4 +1,4 @@
-* [Welcome](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Welcome)
+* [Welcome](https://github.com/Maatwebsite/Laravel-Sidebar/wiki)
 * [Building the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Building-the-Sidebar)
     - Groups
     - Menu
