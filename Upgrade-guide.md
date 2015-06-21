@@ -9,4 +9,4 @@
 ### Syntax changes
 
 - `addItem()` -> `item()`
-- Magic getters and setters zijn verwijderd. `$group-weight = 0` -> `$group->weight(0)`;
+- Magic getters and setters zijn verwijderd. `$group->weight = 0` -> `$group->weight(0)`;
