@@ -1,4 +1,4 @@
-# Upgrade 1.0 -> 2.0
+# Upgrade 1.1 -> 2.0
 
 ### Architectural changes
 - The purpose of the `SidebarManager` is changed. The manager is now only responsible for registering the Sidebar, not for building.
