@@ -9,3 +9,4 @@
 * [Registering the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Registering-the-Sidebar)
 * [Rendering the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Rendering-the-Sidebar)
 * [Caching the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Caching-the-Sidebar)
+* [Extending the Sidebar](https://github.com/Maatwebsite/Laravel-Sidebar/wiki/Extending-the-Sidebar)
