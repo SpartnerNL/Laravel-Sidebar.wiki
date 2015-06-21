@@ -11,3 +11,9 @@
 
 - `addItem()` -> `item()`
 - Magic getters and setters zijn verwijderd. `$group->weight = 0` -> `$group->weight(0)`;
+- `$badge->color = ''` -> `$badge->setClass()`;
+- `$badge->value = ''` -> `$badge->setValue()`;
+- Class `SidebarGroup` -> interface `Group`
+- Class `SidebarItem` -> interface `Item`
+- Class `SidebarBadge` -> interface `Badge`
+- Class `SidebarAppend` -> interface `Append`
