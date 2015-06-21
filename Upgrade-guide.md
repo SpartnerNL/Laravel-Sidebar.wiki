@@ -7,3 +7,6 @@
 - It's no longer possible to use multiple view composers to fill the sidebar, due to caching implementation. Instead create a new class that extends `Maatwebsite\Sidebar\SidebarExtender` and add it to your Sidebar. (See full example in Wiki)
 
 ### Syntax changes
+
+- `addItem()` -> `item()`
+- Magic getters and setters zijn verwijderd. `$group-weight = 0` -> `$group->weight(0)`;
