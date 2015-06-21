@@ -16,7 +16,7 @@ class YourModuleSidebarExtender implements SidebarExtender
 
 You can easily register these extenders in your custom Sidebar class:
 
-```
+```php
 class YourSidebar implements Sidebar
 {
     public function build()
@@ -27,5 +27,5 @@ class YourSidebar implements Sidebar
             $extender->extendWith($this->menu)
         );
     }
-
 }
+```
