@@ -17,7 +17,7 @@ After updating composer, add the ServiceProvider to the providers array in `conf
 Add the package middleware to `App\Http\Kernel`:
 
 ```php
-`'Maatwebsite\Sidebar\Middleware\ResolveSidebars'`
+'Maatwebsite\Sidebar\Middleware\ResolveSidebars'
 ```
 
 To publish the default views use:
