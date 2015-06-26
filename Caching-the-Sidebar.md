@@ -2,16 +2,16 @@ When dealing with a lot of menu items, authorization checks, badges filled by va
 
 If you have a static sidebar, which is the same for everybody, you can change the `sidebar.cache.method` option to `static`. If the sidebar can be different for every logged in user, you should set the config setting to `user-based`.
 
-If you are using different classes inside your sidebar class (for example to get the user rights), you will have to tell the sidebar which properties should be cached: the class should implement `Serializable` and use the `Maatwebsite\Sidebar\Traits\CacheableTrait` trait. To indicate what should be cached you have to set those property names inside `$cacheables`: mostly this will only be `menu`.
+The class should implement `Maatwebsite\Sidebar\ShouldCache` and use the `Maatwebsite\Sidebar\Traits\CacheableTrait` trait.
 
 ```php
-use Serializable;
 use Maatwebsite\Sidebar\Menu;
 use Maatwebsite\Sidebar\Sidebar;
+use Maatwebsite\Sidebar\ShouldCache;
 use Illuminate\Contracts\Auth\Guard;
 use Maatwebsite\Sidebar\Traits\CacheableTrait;
 
-class AdministrationSidebar implements Sidebar, Serializable
+class AdministrationSidebar implements Sidebar, ShouldCache
 {
     use CacheableTrait;
 
@@ -29,13 +29,6 @@ class AdministrationSidebar implements Sidebar, Serializable
      * @var
      */
     protected $menu;
-
-    /**
-     * @var array
-     */
-    protected $cacheables = [
-        'menu'
-    ];
 
     /**
      * @param Menu  $menu
@@ -65,3 +58,7 @@ class AdministrationSidebar implements Sidebar, Serializable
     }
 }
 ```
+
+# Flushing the Cache
+
+You can use the `Maatwebsite\Sidebar\Domain\Events\FlushesSidebarCache` event handler in your own application to tell the package when it should flush the cache. The event class itself should implement `Maatwebsite\Sidebar\Domain\Events\ShouldFlushCache`
